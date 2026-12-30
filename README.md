@@ -17,6 +17,6 @@
 <a href="https://www.instagram.com/dhruvildhamecha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/videos-dark.svg"><img src="assets/videos-light.svg" alt="System design videos" height=44></picture></a>
 </p>
 
-Most of my recent code is in private company repos. These two are open, and you can read all of it: **[Cormidect](https://github.com/Dhruvil0037/Cormidect)** for real-time chat, voice and video, and **[Learnexik](https://github.com/Dhruvil0037/Learnexik)** for courses and payments.
+Most of my code is in private repos, both company work and personal projects. These two are open, and you can read all of it: **[Cormidect](https://github.com/Dhruvil0037/Cormidect)** for real-time chat, voice and video, and **[Learnexik](https://github.com/Dhruvil0037/Learnexik)** for courses and payments.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="My contributions, eaten by a snake" width="100%"></picture>
