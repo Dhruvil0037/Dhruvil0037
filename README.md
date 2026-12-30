@@ -21,6 +21,9 @@ Most of my code is in private repos, both company work and personal projects. He
 
 - **[Dayzen](https://www.dayzen.io)**: a multi-tenant HR and project management SaaS I created from scratch, with an AI assistant and MCP tools.
 - **[Capking](https://capking.rexiops.dev)**: drop in a video and it captions itself, in Indian languages and Hinglish. Next.js, TypeScript and FastAPI.
+- **Voice calling AI agent**: a team project I led the architecture for, with Pipecat and RAG. Internal, not released yet.
+- **AI Game Generator**: describe a game in chat, and an AI agent writes it and runs it beside the chat. Private code.
+- **Nimbus**: turns Instagram comments and WhatsApp keywords into automatic replies. Internal tool.
 - **[Squadexa AI](https://www.squadexa.ai)**: AI tools for writing and checking copy.
 - **[Casa39](https://www.casa39.it)**: an AI shopping assistant for an Italian home store.
 
